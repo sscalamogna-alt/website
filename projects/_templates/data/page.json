@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "year": "2026",
+    "slug": "example-page",
+    "title": "Example Page",
+    "owner": "",
+    "status": "draft"
+  },
+  "brand_source_version": "",
+  "content": {
+    "hero": {
+      "heading": "",
+      "body": "",
+      "cta_text": "",
+      "cta_url": ""
+    },
+    "sections": []
+  }
+}

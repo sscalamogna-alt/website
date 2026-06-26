@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChartEx - Visual Proof v1</title>
+  <style>
+    :root {
+      --cw-green: #007c57;
+      --cw-deep: #102d24;
+      --cw-slate: #edf1ef;
+      --cw-ink: #14221c;
+      --cw-muted: #56645e;
+      --cw-line: #d6ddd8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Avenir Next", "Segoe UI", sans-serif;
+      color: var(--cw-ink);
+      background: radial-gradient(circle at 20% 0%, #eef6f2 0%, #ffffff 32%);
+      line-height: 1.5;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 24px; }
+    .proof-banner {
+      background: #183c30;
+      color: #fff;
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+    .hero {
+      padding: 30px;
+      border: 1px solid var(--cw-line);
+      border-radius: 16px;
+      background: #fff;
+      box-shadow: 0 10px 30px rgba(16, 45, 36, 0.06);
+    }
+    .kicker {
+      color: var(--cw-green);
+      text-transform: uppercase;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+    }
+    h1 { margin: 10px 0 14px; font-size: clamp(30px, 5vw, 52px); line-height: 1.08; }
+    h2 { margin: 0 0 12px; font-size: 31px; line-height: 1.15; }
+    h3 { margin: 0 0 6px; font-size: 20px; }
+    .lede { font-size: 19px; color: #24322c; max-width: 900px; }
+    .cta-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .cta-card {
+      border: 1px solid var(--cw-line);
+      border-radius: 12px;
+      padding: 14px;
+      background: #fff;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      border-radius: 999px;
+      padding: 11px 16px;
+      font-weight: 700;
+      margin-top: 8px;
+    }
+    .btn-primary { background: var(--cw-green); color: #fff; }
+    .btn-secondary { border: 1px solid var(--cw-line); color: var(--cw-deep); }
+    .proof-strip {
+      margin-top: 18px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+    .metric {
+      border: 1px solid var(--cw-line);
+      border-radius: 12px;
+      background: var(--cw-slate);
+      padding: 14px;
+    }
+    .metric strong { display: block; font-size: 27px; color: var(--cw-deep); margin-bottom: 6px; }
+    .panel {
+      margin-top: 24px;
+      border: 1px solid var(--cw-line);
+      border-radius: 14px;
+      background: #fff;
+      padding: 24px;
+    }
+    .three-col {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+    .card {
+      border: 1px solid var(--cw-line);
+      border-radius: 12px;
+      padding: 16px;
+      background: #fff;
+    }
+    .final-cta {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+    .small { color: var(--cw-muted); font-size: 14px; }
+    @media (max-width: 900px) {
+      .wrap { padding: 16px; }
+      .proof-strip, .three-col, .cta-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="proof-banner">VISUAL PROOF v1 - ChartEx page concept (copy and structure draft)</div>
+
+    <section class="hero">
+      <span class="kicker">Hero Revision</span>
+      <h1>ChartEx: manufacturing intelligence built by process improvers, not generic BI teams</h1>
+      <p class="lede">When output stalls, most teams see symptoms instead of causes. ChartEx connects to your plant data, reveals true constraints, and gives your team a prioritized plan to unlock capacity and financial value quickly.</p>
+
+      <div class="proof-strip" aria-label="Proof points">
+        <article class="metric">
+          <strong>40%+</strong>
+          <span>Capacity improvement potential identified in 2 weeks</span>
+        </article>
+        <article class="metric">
+          <strong>$4.7m</strong>
+          <span>Marginal profit per year from a +19% output increase</span>
+        </article>
+        <article class="metric">
+          <strong>2-3 wk</strong>
+          <span>From connecting data to a prioritized plan</span>
+        </article>
+      </div>
+
+      <div class="cta-grid">
+        <article class="cta-card">
+          <h3>Executive path</h3>
+          <p class="small">For plant leaders and operations executives evaluating where to invest next.</p>
+          <a class="btn btn-primary" href="#">Book a Demo</a>
+        </article>
+        <article class="cta-card">
+          <h3>Champion path</h3>
+          <p class="small">For engineers and improvement teams who want to see workflows and screens.</p>
+          <a class="btn btn-secondary" href="#">Explore ChartEx</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Low lift to start. Fast time to value. Secure by design.</h2>
+      <div class="three-col">
+        <article class="card">
+          <h3>Speed to value</h3>
+          <p>From connected data to a prioritized plan in 2-3 weeks.</p>
+        </article>
+        <article class="card">
+          <h3>Team effort</h3>
+          <p>Fits existing daily and weekly operating cadence to reduce implementation friction.</p>
+        </article>
+        <article class="card">
+          <h3>Data security</h3>
+          <p>Role-based access, controlled integrations, and enterprise deployment options.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>See how much value is at stake before you commit</h2>
+      <p>Estimate annual value in throughput, downtime, and working capital terms, including proof points like <strong>$4.7m marginal profit per year</strong> from a <strong>+19% output increase</strong>.</p>
+      <div class="final-cta">
+        <a class="btn btn-primary" href="#">Book a Demo</a>
+        <a class="btn btn-secondary" href="#">Estimate Your ROI</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

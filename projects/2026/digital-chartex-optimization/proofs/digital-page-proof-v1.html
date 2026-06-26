@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chartwell Digital - Visual Proof v1</title>
+  <style>
+    :root {
+      --cw-green: #007c57;
+      --cw-deep: #0f3b2f;
+      --cw-beige: #ece7df;
+      --cw-ink: #14201b;
+      --cw-muted: #5a665f;
+      --cw-card: #f8f6f2;
+      --cw-line: #d7d0c6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Avenir Next", "Segoe UI", sans-serif;
+      color: var(--cw-ink);
+      background: linear-gradient(180deg, #f7f4ef 0%, #ffffff 24%);
+      line-height: 1.5;
+    }
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+    .proof-banner {
+      background: var(--cw-deep);
+      color: #fff;
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 14px;
+      letter-spacing: 0.02em;
+      margin-bottom: 20px;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 24px;
+      align-items: center;
+      padding: 28px;
+      border: 1px solid var(--cw-line);
+      border-radius: 16px;
+      background: #fff;
+      box-shadow: 0 8px 28px rgba(20, 32, 27, 0.05);
+    }
+    h1 { margin: 0 0 14px; font-size: clamp(32px, 5vw, 50px); line-height: 1.08; }
+    h2 { margin: 0 0 12px; font-size: 32px; line-height: 1.15; }
+    h3 { margin: 0 0 8px; font-size: 20px; }
+    .kicker {
+      display: inline-block;
+      font-weight: 700;
+      color: var(--cw-green);
+      margin-bottom: 10px;
+      text-transform: uppercase;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+    }
+    .lede { font-size: 19px; color: #26332d; margin-bottom: 16px; }
+    .diff {
+      font-size: 16px;
+      padding: 10px 12px;
+      border-left: 4px solid var(--cw-green);
+      background: #f3faf7;
+      border-radius: 8px;
+      margin-bottom: 18px;
+    }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 14px; }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      border-radius: 999px;
+      padding: 12px 18px;
+      font-weight: 700;
+      border: 1px solid transparent;
+    }
+    .btn-primary { background: var(--cw-green); color: #fff; }
+    .btn-secondary { background: #fff; color: var(--cw-deep); border-color: var(--cw-line); }
+    .proof-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .metric {
+      background: var(--cw-card);
+      border: 1px solid var(--cw-line);
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .metric strong { display: block; color: var(--cw-deep); font-size: 26px; margin-bottom: 6px; }
+    .panel {
+      margin-top: 26px;
+      padding: 24px;
+      background: #fff;
+      border: 1px solid var(--cw-line);
+      border-radius: 14px;
+    }
+    .two-col {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .card {
+      border: 1px solid var(--cw-line);
+      border-radius: 12px;
+      padding: 16px;
+      background: #fff;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { border-bottom: 1px solid var(--cw-line); text-align: left; padding: 12px 8px; vertical-align: top; }
+    th { color: var(--cw-deep); background: #f6f3ee; }
+    .note { color: var(--cw-muted); font-size: 14px; margin-top: 10px; }
+    @media (max-width: 900px) {
+      .hero, .two-col, .proof-strip { grid-template-columns: 1fr; }
+      .wrap { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="proof-banner">VISUAL PROOF v1 - Chartwell Digital page concept (copy and structure draft)</div>
+
+    <section class="hero">
+      <div>
+        <span class="kicker">Hero Revision</span>
+        <h1>Digital manufacturing improvement that finds hidden capacity before you spend capex</h1>
+        <p class="lede">Most plants are asked to deliver more output with the same assets, teams, and budget. Chartwell Digital helps leaders pinpoint hidden losses, prioritize highest-value actions, and convert operational gains into financial impact.</p>
+        <p class="diff">Built by real process improvers. Designed to deliver answers, not dashboards.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#">Book a Demo</a>
+          <a class="btn btn-secondary" href="#">Estimate Your ROI</a>
+        </div>
+      </div>
+      <div>
+        <div class="card">
+          <h3>Why this opening</h3>
+          <p>Pain-first lead, proof immediately visible, and role-appropriate CTAs to improve executive conversion while preserving technical exploration intent.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="proof-strip" aria-label="Proof points">
+      <article class="metric">
+        <strong>40%+</strong>
+        <span>Capacity improvement potential identified in 2 weeks</span>
+      </article>
+      <article class="metric">
+        <strong>$4.7m</strong>
+        <span>Marginal profit per year from a +19% output increase</span>
+      </article>
+      <article class="metric">
+        <strong>2-3 wk</strong>
+        <span>From connecting data to a prioritized plan</span>
+      </article>
+    </section>
+
+    <section class="panel">
+      <h2>Start with the right path for your plant</h2>
+      <div class="two-col">
+        <article class="card">
+          <h3>ChartEx Platform</h3>
+          <p>For teams that need fast opportunity identification from existing plant data, with clear bottleneck visibility and prioritized actions.</p>
+        </article>
+        <article class="card">
+          <h3>Bespoke Digital Solutions</h3>
+          <p>For targeted operational challenges that require tailored models and workflows aligned to your process physics and decision cadence.</p>
+        </article>
+      </div>
+      <p class="note">Most clients start with ChartEx to quantify opportunity, then scale with bespoke tools where needed.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Estimate the value before you commit</h2>
+      <p>Use the ROI calculator to estimate financial upside from productivity gains, reduced losses, and avoided capex.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#">Estimate Your ROI</a>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Choose the outcome you need</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Business outcome</th>
+            <th>Tool/module</th>
+            <th>What it answers</th>
+            <th>Typical value created</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Performance Optimization</td>
+            <td>Process Visualizer</td>
+            <td>Where is flow constrained right now?</td>
+            <td>Higher throughput from existing assets</td>
+          </tr>
+          <tr>
+            <td>Downtime Reduction</td>
+            <td>Downtime Paretos</td>
+            <td>Which losses matter most by time and frequency?</td>
+            <td>Faster root-cause prioritization</td>
+          </tr>
+          <tr>
+            <td>Working Capital Reduction</td>
+            <td>Inventory Management</td>
+            <td>Where is inventory disconnected from demand?</td>
+            <td>Lower inventory exposure without delivery risk</td>
+          </tr>
+          <tr>
+            <td>Technical Problem Solving</td>
+            <td>Fault Tree Modelling</td>
+            <td>What causes recurring failures?</td>
+            <td>Less firefighting, more stable output</td>
+          </tr>
+          <tr>
+            <td>Process Control</td>
+            <td>Process Control Dashboards</td>
+            <td>Are we staying in the operating window?</td>
+            <td>Reduced drift and quality loss</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>
